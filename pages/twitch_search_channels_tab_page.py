@@ -84,6 +84,7 @@ class TwitchSearchChannelsTabPage(BasePage):
             return False
 
         log_info(f"Found {len(channels)} channels")
+        # FIXME: 使用random選元素, 會導致多滑動一次
         selected_channel = random.choice(channels)
         
         try:
